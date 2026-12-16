@@ -31,7 +31,7 @@ public class TestCar {
         //Assert
        // assertEquals(expected, actual);
     }
-}
+
 //Skapa ett objekt av Car + autogenerera Car
 //Car car = new Car();
 
